@@ -1,0 +1,1 @@
+Kleːs configuration settings are stored in the file `.env` located at the root installation folder.
