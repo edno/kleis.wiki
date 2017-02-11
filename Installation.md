@@ -5,7 +5,7 @@
 * Composer
 
 ## Composer installation
-In your installation folder (e.g. `\var\www`), run the following **Composer** command:
+In the target folder (e.g. `\var\www`), run the following **Composer** command:
 ```shell
 composer create-project edno/kleis --no-dev
 ```
