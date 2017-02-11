@@ -15,7 +15,7 @@ Download the latest [release package](https://github.com/edno/kleis/releases/) `
 ```
 unzip kleis-X.Y.zip -d /var/www/kleis
 ```
-Run the following **Composer** command:
+From the target folder, run the following **Composer** command:
 ```shell
 composer install --no-dev
 ```
