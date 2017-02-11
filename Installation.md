@@ -2,13 +2,25 @@
 * Database MySQL or PgSQL
 * Apache2 or Nginx
 * PHP 5.6 or 7.x
-* Composer
+* [Composer](https://getcomposer.org)
 
-## Composer installation
+## Installation
+### Using Composer
 In the target folder (e.g. `\var\www`), run the following **Composer** command:
 ```shell
 composer create-project edno/kleis --no-dev
 ```
+### Using Release Package
+Download the latest [release package](https://github.com/edno/kleis/releases/) `kleis-X.Y.zip`, and extract it into the the target folder (e.g. `\var\www`):
+```
+unzip kleis-X.Y.zip -d \var\www\kleis
+```
+Run the following **Composer** command:
+```shell
+composer install --no-dev
+```
+
+### Apache setup
 Setup the website in **Apache** with following commands:
 ```shell
 cp kleis.conf /etc/apache2/sites-available/
@@ -16,6 +28,8 @@ a2dissite 000-default
 a2ensite kleis
 service apache2 restart
 ```
+
+### Finalize installation
 In a browser open the following **URL** (for default Apache configuration):
 ```
 http://localhost/
