@@ -10,7 +10,7 @@ At the root of the target folder (e.g. `/var/www`), run the following **Composer
 ```shell
 composer create-project edno/kleis --no-dev
 ```
-### Using Release Package
+### Using Release Package (alternative)
 Download the latest [release package](https://github.com/edno/kleis/releases/) `kleis-X.Y.zip`, and extract it into the the target folder (e.g. `/var/www/kleis`):
 ```
 unzip kleis-X.Y.zip -d /var/www/kleis
