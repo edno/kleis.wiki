@@ -36,4 +36,4 @@ http://localhost/
 ```
 Follow the **installation wizard** for completing the setup.
 
-Once the setup is complete you can log in with the email `admin@kleis.app` and password `admin`. You should create a new super administrator and disable de default one.
+Once the setup is complete you can log in with the email `admin@kleis.app` and password `admin`. You should create a new super administrator and disable the default one.
